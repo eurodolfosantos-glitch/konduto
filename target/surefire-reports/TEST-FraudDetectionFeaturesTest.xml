@@ -1,0 +1,421 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="FraudDetectionFeaturesTest" time="0.387" tests="19" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="gopherProxySet" value="false"/>
+    <property name="awt.toolkit" value="sun.lwawt.macosx.LWCToolkit"/>
+    <property name="java.specification.version" value="11"/>
+    <property name="sun.cpu.isalist" value=""/>
+    <property name="sun.jnu.encoding" value="UTF-8"/>
+    <property name="java.class.path" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/test-classes:/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/classes:/Users/rodolfosantos/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/rodolfosantos/.m2/repository/com/h2database/h2/2.2.220/h2-2.2.220.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/rodolfosantos/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/rodolfosantos/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:/Users/rodolfosantos/.m2/repository/org/mockito/mockito-core/5.3.1/mockito-core-5.3.1.jar:/Users/rodolfosantos/.m2/repository/net/bytebuddy/byte-buddy/1.14.4/byte-buddy-1.14.4.jar:/Users/rodolfosantos/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.4/byte-buddy-agent-1.14.4.jar:/Users/rodolfosantos/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/rodolfosantos/.m2/repository/org/mockito/mockito-junit-jupiter/5.3.1/mockito-junit-jupiter-5.3.1.jar:/Users/rodolfosantos/.m2/repository/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar:/Users/rodolfosantos/.m2/repository/ch/qos/logback/logback-classic/1.4.8/logback-classic-1.4.8.jar:/Users/rodolfosantos/.m2/repository/ch/qos/logback/logback-core/1.4.8/logback-core-1.4.8.jar:"/>
+    <property name="java.vm.vendor" value="Eclipse Adoptium"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="java.vendor.url" value="https://adoptium.net/"/>
+    <property name="user.timezone" value="America/Sao_Paulo"/>
+    <property name="java.vm.specification.version" value="11"/>
+    <property name="os.name" value="Mac OS X"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="BR"/>
+    <property name="sun.boot.library.path" value="/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home/lib"/>
+    <property name="sun.java.command" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/surefire/surefirebooter-20250801000534926_3.jar /Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/surefire 2025-08-01T00-05-34_863-jvmRun1 surefire-20250801000534926_1tmp surefire_0-20250801000534926_2tmp"/>
+    <property name="http.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="surefire.test.class.path" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/test-classes:/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/classes:/Users/rodolfosantos/.m2/repository/com/google/code/gson/gson/2.10.1/gson-2.10.1.jar:/Users/rodolfosantos/.m2/repository/com/h2database/h2/2.2.220/h2-2.2.220.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter/5.9.3/junit-jupiter-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-api/5.9.3/junit-jupiter-api-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/opentest4j/opentest4j/1.2.0/opentest4j-1.2.0.jar:/Users/rodolfosantos/.m2/repository/org/junit/platform/junit-platform-commons/1.9.3/junit-platform-commons-1.9.3.jar:/Users/rodolfosantos/.m2/repository/org/apiguardian/apiguardian-api/1.1.2/apiguardian-api-1.1.2.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-params/5.9.3/junit-jupiter-params-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/jupiter/junit-jupiter-engine/5.9.3/junit-jupiter-engine-5.9.3.jar:/Users/rodolfosantos/.m2/repository/org/junit/platform/junit-platform-engine/1.9.3/junit-platform-engine-1.9.3.jar:/Users/rodolfosantos/.m2/repository/org/mockito/mockito-core/5.3.1/mockito-core-5.3.1.jar:/Users/rodolfosantos/.m2/repository/net/bytebuddy/byte-buddy/1.14.4/byte-buddy-1.14.4.jar:/Users/rodolfosantos/.m2/repository/net/bytebuddy/byte-buddy-agent/1.14.4/byte-buddy-agent-1.14.4.jar:/Users/rodolfosantos/.m2/repository/org/objenesis/objenesis/3.3/objenesis-3.3.jar:/Users/rodolfosantos/.m2/repository/org/mockito/mockito-junit-jupiter/5.3.1/mockito-junit-jupiter-5.3.1.jar:/Users/rodolfosantos/.m2/repository/org/slf4j/slf4j-api/2.0.7/slf4j-api-2.0.7.jar:/Users/rodolfosantos/.m2/repository/ch/qos/logback/logback-classic/1.4.8/logback-classic-1.4.8.jar:/Users/rodolfosantos/.m2/repository/ch/qos/logback/logback-core/1.4.8/logback-core-1.4.8.jar:"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="user.home" value="/Users/rodolfosantos"/>
+    <property name="user.language" value="pt"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.version.date" value="2024-07-16"/>
+    <property name="java.home" value="/Library/Java/JavaVirtualMachines/temurin-11.jdk/Contents/Home"/>
+    <property name="file.separator" value="/"/>
+    <property name="basedir" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.awt.graphicsenv" value="sun.awt.CGraphicsEnvironment"/>
+    <property name="surefire.real.class.path" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto/target/surefire/surefirebooter-20250801000534926_3.jar"/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="ftp.nonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+    <property name="java.runtime.version" value="11.0.24+8"/>
+    <property name="user.name" value="rodolfosantos"/>
+    <property name="path.separator" value=":"/>
+    <property name="os.version" value="14.4"/>
+    <property name="java.runtime.name" value="OpenJDK Runtime Environment"/>
+    <property name="file.encoding" value="UTF-8"/>
+    <property name="java.vm.name" value="OpenJDK 64-Bit Server VM"/>
+    <property name="java.vendor.version" value="Temurin-11.0.24+8"/>
+    <property name="localRepository" value="/Users/rodolfosantos/.m2/repository"/>
+    <property name="java.vendor.url.bug" value="https://github.com/adoptium/adoptium-support/issues"/>
+    <property name="java.io.tmpdir" value="/var/folders/xg/s4chp3r97bj0q_t84gfvskw40000gn/T/"/>
+    <property name="java.version" value="11.0.24"/>
+    <property name="user.dir" value="/Users/rodolfosantos/dev/eworld/projects/bes-fcm/konduto"/>
+    <property name="os.arch" value="aarch64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="java.awt.printerjob" value="sun.lwawt.macosx.CPrinterJob"/>
+    <property name="sun.os.patch.level" value="unknown"/>
+    <property name="java.library.path" value="/Users/rodolfosantos/Library/Java/Extensions:/Library/Java/Extensions:/Network/Library/Java/Extensions:/System/Library/Java/Extensions:/usr/lib/java:."/>
+    <property name="java.vm.info" value="mixed mode"/>
+    <property name="java.vendor" value="Eclipse Adoptium"/>
+    <property name="java.vm.version" value="11.0.24+8"/>
+    <property name="java.specification.maintenance.version" value="2"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeBig"/>
+    <property name="java.class.version" value="55.0"/>
+    <property name="socksNonProxyHosts" value="local|*.local|169.254/16|*.169.254/16"/>
+  </properties>
+  <testcase name="testGetCcScoreSqlQuery" classname="FraudDetectionFeaturesTest" time="0.15"/>
+  <testcase name="testDifferentCreditCardNumbers" classname="FraudDetectionFeaturesTest" time="0.144">
+    <system-out><![CDATA[00:05:35.538 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.541 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.541 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.666 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.666 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.670 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.670 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.671 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.671 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 411111-1111
+00:05:35.671 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 411111-1111
+00:05:35.671 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.674 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Parameter set: 411111-1111
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.675 [main] INFO  FraudDetectionFeatures - No results found for credit card: 411111-1111
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Returning default score: 0.0
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 0.0
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 555555-5555
+00:05:35.675 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 555555-5555
+00:05:35.675 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.678 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.678 [main] INFO  FraudDetectionFeatures - Parameter set: 555555-5555
+00:05:35.678 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.678 [main] INFO  FraudDetectionFeatures - No results found for credit card: 555555-5555
+00:05:35.678 [main] INFO  FraudDetectionFeatures - Returning default score: 0.0
+00:05:35.678 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 0.0
+]]></system-out>
+  </testcase>
+  <testcase name="testSimulateDbQueryUnknownCard" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.680 [main] INFO  FraudDetectionFeatures - Simulating database query for card: 999999-9999
+00:05:35.680 [main] INFO  FraudDetectionFeatures - No simulated data found for card: 999999-9999
+]]></system-out>
+  </testcase>
+  <testcase name="testSqlQueryValidation" classname="FraudDetectionFeaturesTest" time="0.001"/>
+  <testcase name="testCalculateFeaturesNullInput" classname="FraudDetectionFeaturesTest" time="0.003">
+    <system-out><![CDATA[00:05:35.682 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: null
+00:05:35.683 [main] ERROR FraudDetectionFeatures - Error calculating features: null
+]]></system-out>
+  </testcase>
+  <testcase name="testCompleteIntegrationFlow" classname="FraudDetectionFeaturesTest" time="0.011">
+    <system-out><![CDATA[00:05:35.685 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 150.75, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.688 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 150.75
+00:05:35.689 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 150.75
+00:05:35.689 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.689 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.689 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.689 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.690 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.690 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.690 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.690 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.690 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.693 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.694 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":150.75,"CPF_RATING":0.0,"CC_SCORE":3.0}
+]]></system-out>
+  </testcase>
+  <testcase name="testDatabaseConnectionFunctionality" classname="FraudDetectionFeaturesTest" time="0.003"/>
+  <testcase name="testMalformedTransactionJson" classname="FraudDetectionFeaturesTest" time="0.01">
+    <system-out><![CDATA[00:05:35.700 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": "not_a_number", "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.700 [main] ERROR FraudDetectionFeatures - Error calculating features: For input string: "not_a_number"
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 0.0
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 0.0
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.700 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.700 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.700 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.700 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.703 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":0.0,"CPF_RATING":0.0,"CC_SCORE":3.0}
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 87.99, "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: null, Amount: 87.99
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 87.99
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: null
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=null
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=null
+00:05:35.704 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "unknown", "rating": "unknown"}
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Parsed rating: unknown
+00:05:35.704 [main] INFO  FraudDetectionFeatures - CPF rating 'unknown' -> returning null
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: null
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.704 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.704 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.707 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":87.99,"CC_SCORE":3.0}
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 87.99, "cpf": "94548325069"}
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 87.99
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 87.99
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.708 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.708 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.709 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.709 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.709 [main] ERROR FraudDetectionFeatures - Error calculating features: null
+]]></system-out>
+  </testcase>
+  <testcase name="testDifferentCpfFormats" classname="FraudDetectionFeaturesTest" time="0.002">
+    <system-out><![CDATA[00:05:35.710 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.710 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.710 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 12345678901
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=12345678901
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=12345678901
+00:05:35.710 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "unknown", "rating": "unknown"}
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Parsed rating: unknown
+00:05:35.710 [main] INFO  FraudDetectionFeatures - CPF rating 'unknown' -> returning null
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 00000000000
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=00000000000
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=00000000000
+00:05:35.710 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "unknown", "rating": "unknown"}
+00:05:35.710 [main] INFO  FraudDetectionFeatures - Parsed rating: unknown
+00:05:35.710 [main] INFO  FraudDetectionFeatures - CPF rating 'unknown' -> returning null
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateCcScoreFromDatabase" classname="FraudDetectionFeaturesTest" time="0.007">
+    <system-out><![CDATA[00:05:35.712 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.712 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.712 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.715 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.716 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.716 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.716 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.717 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+]]></system-out>
+  </testcase>
+  <testcase name="testEdgeCaseAmounts" classname="FraudDetectionFeaturesTest" time="0.014">
+    <system-out><![CDATA[00:05:35.721 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 0, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.721 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 0.0
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 0.0
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.722 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.722 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.722 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.722 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.725 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.725 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.725 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":0.0,"CPF_RATING":0.0,"CC_SCORE":3.0}
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": -100, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: -100.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: -100.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.726 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.726 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.726 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.726 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":-100.0,"CPF_RATING":0.0,"CC_SCORE":3.0}
+00:05:35.729 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 999999.99, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 999999.99
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 999999.99
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.730 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.730 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.730 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.730 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.732 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.732 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.732 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.732 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.732 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.733 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.733 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":999999.99,"CPF_RATING":0.0,"CC_SCORE":3.0}
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateFeaturesInvalidJson" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.734 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {invalid json}
+00:05:35.734 [main] ERROR FraudDetectionFeatures - Error calculating features: com.google.gson.stream.MalformedJsonException: Expected ':' at line 1 column 11 path $.invalid
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateFeaturesEmptyJson" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.734 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {}
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: null, Amount: 0.0
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 0.0
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: null
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=null
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=null
+00:05:35.735 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "unknown", "rating": "unknown"}
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Parsed rating: unknown
+00:05:35.735 [main] INFO  FraudDetectionFeatures - CPF rating 'unknown' -> returning null
+00:05:35.735 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: null
+00:05:35.735 [main] ERROR FraudDetectionFeatures - Error calculating features: null
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateCpfRatingUnknown" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.736 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 12345678901
+00:05:35.736 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=12345678901
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=12345678901
+00:05:35.736 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "unknown", "rating": "unknown"}
+00:05:35.736 [main] INFO  FraudDetectionFeatures - Parsed rating: unknown
+00:05:35.736 [main] INFO  FraudDetectionFeatures - CPF rating 'unknown' -> returning null
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateCpfRatingGood" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.737 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.737 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.737 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.737 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.737 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+]]></system-out>
+  </testcase>
+  <testcase name="testSimulateDbQuery" classname="FraudDetectionFeaturesTest" time="0.001">
+    <system-out><![CDATA[00:05:35.738 [main] INFO  FraudDetectionFeatures - Simulating database query for card: 548110-2104
+00:05:35.739 [main] INFO  FraudDetectionFeatures - Found 4 transactions for card
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateCcScoreUnknownCard" classname="FraudDetectionFeaturesTest" time="0.004">
+    <system-out><![CDATA[00:05:35.740 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 999999-9999
+00:05:35.740 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 999999-9999
+00:05:35.740 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.742 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.742 [main] INFO  FraudDetectionFeatures - Parameter set: 999999-9999
+00:05:35.742 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.742 [main] INFO  FraudDetectionFeatures - No results found for credit card: 999999-9999
+00:05:35.742 [main] INFO  FraudDetectionFeatures - Returning default score: 0.0
+00:05:35.742 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 0.0
+]]></system-out>
+  </testcase>
+  <testcase name="testCalculateFeaturesValidTransaction" classname="FraudDetectionFeaturesTest" time="0.004">
+    <system-out><![CDATA[00:05:35.743 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 87.99, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.743 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 87.99
+00:05:35.743 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 87.99
+00:05:35.743 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.743 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.743 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.744 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.744 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.744 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.744 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.744 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.744 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.746 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":87.99,"CPF_RATING":0.0,"CC_SCORE":3.0}
+]]></system-out>
+  </testcase>
+  <testcase name="testDifferentTransactionAmounts" classname="FraudDetectionFeaturesTest" time="0.01">
+    <system-out><![CDATA[00:05:35.748 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 0.01, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 0.01
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 0.01
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.748 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.748 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.748 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.748 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.750 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":0.01,"CPF_RATING":0.0,"CC_SCORE":3.0}
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 999.99, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 999.99
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 999.99
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.751 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.751 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.751 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.751 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":999.99,"CPF_RATING":0.0,"CC_SCORE":3.0}
+00:05:35.753 [main] INFO  FraudDetectionFeatures - Starting feature calculation for transaction: {"total_amount": 1000000.0, "cpf": "94548325069", "cc": {"bin": "548110", "last4": "2104"}}
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Parsed transaction - CPF: 94548325069, Amount: 1000000.0
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Set TOTAL_AMOUNT: 1000000.0
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Calculating CPF rating for: 94548325069
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Making API call to: http://localhost:3000/cpf_query?cpf=94548325069
+Making HTTP GET request to: http://localhost:3000/cpf_query?cpf=94548325069
+00:05:35.754 [main] INFO  FraudDetectionFeatures - API response: {"cpf": "94548325069", "rating": "good"}
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Parsed rating: good
+00:05:35.754 [main] INFO  FraudDetectionFeatures - CPF rating 'good' -> returning 0.0
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Calculated CPF_RATING: 0.0
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Calculating CC score for card: 548110-2104
+00:05:35.754 [main] INFO  FraudDetectionFeatures - Executing CC score query for card: 548110-2104
+00:05:35.754 [main] INFO  FraudDetectionFeatures - SQL query: SELECT     cct.credit_card,     SUM(         CASE ts.status             WHEN 'approved' THEN -1.0             WHEN 'pending' THEN 0.0             WHEN 'declined' THEN 5.0             ELSE 0.0         END     ) as CC_SCORE FROM credit_card_transactions cct JOIN transaction_status ts ON cct.transaction_id = ts.transaction_id WHERE cct.credit_card = ? GROUP BY cct.credit_card
+00:05:35.756 [main] INFO  FraudDetectionFeatures - Database connection established
+00:05:35.756 [main] INFO  FraudDetectionFeatures - Parameter set: 548110-2104
+00:05:35.756 [main] INFO  FraudDetectionFeatures - Query executed
+00:05:35.756 [main] INFO  FraudDetectionFeatures - Query result - CC_SCORE: 3.0
+00:05:35.756 [main] INFO  FraudDetectionFeatures - Retrieved CC score from database: 3.0
+00:05:35.757 [main] INFO  FraudDetectionFeatures - Calculated CC_SCORE: 3.0
+00:05:35.757 [main] INFO  FraudDetectionFeatures - Feature calculation completed: {"TOTAL_AMOUNT":1000000.0,"CPF_RATING":0.0,"CC_SCORE":3.0}
+]]></system-out>
+  </testcase>
+</testsuite>

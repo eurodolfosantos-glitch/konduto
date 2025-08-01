@@ -1,0 +1,7 @@
+database/DatabaseConnection.class
+FraudDetectionFeatures.class
+model/CreditCard.class
+model/Features.class
+model/Transaction.class
+model/CpfRatingResponse.class
+service/HttpClient.class
